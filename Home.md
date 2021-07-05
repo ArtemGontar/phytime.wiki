@@ -10,4 +10,4 @@ As I business owner I want:
 
 Big picture
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/66dc6878-9558-4798-affb-e5435699cbe3/Fat.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/66dc6878-9558-4798-affb-e5435699cbe3/Fat.png)
+![Big picture](https://i.ibb.co/DbBSQMq/Fat.png)
